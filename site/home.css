@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hardware Heroes 2.0 is a lightweight Python utility for checking CPU, memory, and operating system information, with technology topics across computers, hardware, phones, and software.">
+  <meta name="theme-color" content="#0b1424">
+  <title>Hardware Heroes 2.0 | Clear insight into your system</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">H</span><span>Hardware Heroes <b>2.0</b></span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a aria-current="page" href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="install.html">Get started</a>
+        <a href="project.html">Project</a>
+        <button id="authToggle" class="button" type="button" aria-controls="authArea" aria-expanded="false">Account</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero home-hero">
+      <div class="container hero-grid">
+        <div class="home-hero-copy">
+          <span class="eyebrow">A clearer look at your computer</span>
+          <h1>Know your system.<br><span>Keep it simple.</span></h1>
+          <p class="hero-copy">Hardware Heroes 2.0 is a lightweight Python command-line utility that gives you a readable snapshot of your processor, memory, and operating system.</p>
+          <div class="hero-actions">
+            <a class="button" href="install.html">Get started <span aria-hidden="true">→</span></a>
+            <a class="button ghost" href="features.html">Explore features</a>
+          </div>
+          <div class="home-proof" aria-label="Project details"><span>Python 3.9+</span><span>Open source</span><span>MIT licensed</span></div>
+        </div>
+        <div class="terminal home-terminal" aria-label="Example hardware report">
+          <div class="terminal-top"><i></i><i></i><i></i><span>hardware-report</span></div>
+          <pre><span class="prompt">$</span> python detect-hardware.py
+
+<span class="terminal-heading">Hardware Detection Results</span>
+CPU              [processor name]
+CPU cores        [physical core count]
+CPU threads      [logical thread count]
+Memory           [total memory in GB]
+Operating system [system and release]</pre>
+          <p class="terminal-caption">Example output only. Values are read when you run the script locally.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section topics-section" id="categories" aria-labelledby="topics-title">
+      <div class="container">
+        <div class="section-heading topics-heading">
+          <span class="kicker">Explore technology</span>
+          <h2 id="topics-title">A useful place to start.</h2>
+          <p>Browse four familiar areas of technology. Hardware Heroes focuses on system information; these topic cards help make the site easier to explore.</p>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card topic-computers">
+            <span class="topic-index">01 / COMPUTERS</span>
+            <div class="topic-symbol" aria-hidden="true">PC</div>
+            <h3>Computers</h3>
+            <p>Understand the machine you use every day, from its operating system to its core components.</p>
+          </article>
+          <article class="topic-card topic-hardware">
+            <span class="topic-index">02 / HARDWARE</span>
+            <div class="topic-symbol" aria-hidden="true">HW</div>
+            <h3>Hardware</h3>
+            <p>Get a quick overview of processor details, physical cores, threads, and installed memory.</p>
+          </article>
+          <article class="topic-card topic-phones">
+            <span class="topic-index">03 / PHONES</span>
+            <div class="topic-symbol" aria-hidden="true">PH</div>
+            <h3>Phones</h3>
+            <p>Explore the devices that keep you connected and the software that helps them run.</p>
+          </article>
+          <article class="topic-card topic-software">
+            <span class="topic-index">04 / SOFTWARE</span>
+            <div class="topic-symbol" aria-hidden="true">SW</div>
+            <h3>Software</h3>
+            <p>See how a small Python script can turn system information into a simple, readable report.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" aria-labelledby="how-title">
+      <div class="container how-panel">
+        <div>
+          <span class="kicker">Built to be straightforward</span>
+          <h2 id="how-title">Your system details stay on your machine.</h2>
+          <p>Hardware Heroes runs locally when you launch the Python script. The website itself does not scan your computer.</p>
+        </div>
+        <a class="button dark" href="install.html">See setup steps <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="auth-area" id="authArea" aria-hidden="true">
+      <div class="container">
+        <div class="auth-panel">
+          <div class="auth-heading"><span class="auth-icon" aria-hidden="true">♙</span><div><h2 id="authTitle">Welcome back</h2><p id="authSubtitle">Sign in or create an account.</p></div></div>
+          <div id="authStatus" class="auth-status hidden" role="status" aria-live="polite"></div>
+          <form id="authForm" class="auth-form">
+            <label>Email address<input id="emailInput" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+            <label>Password<input id="passwordInput" type="password" autocomplete="current-password" placeholder="Enter your password" required></label>
+            <div class="auth-actions"><button id="signInBtn" class="button" type="submit">Sign in</button><button id="signUpBtn" class="button secondary" type="button">Create account</button></div>
+          </form>
+          <div id="accountState" class="account-state hidden"><p>You’re signed in as</p><strong id="accountEmail"></strong><div class="auth-actions"><button id="signOutBtn" class="button secondary" type="button">Sign out</button></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner"><span>© 2026 Hardware Heroes 2.0 · MIT License</span><nav aria-label="Footer"><a href="project.html">Project</a><a href="https://github.com/abestech123HardwareHeroes2-0/HardwareHeroes-2.0">GitHub</a></nav></div>
+  </footer>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
