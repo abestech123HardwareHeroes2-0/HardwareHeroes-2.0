@@ -1,36 +1,55 @@
 # Hardware Heroes 2.0
 
-A Python utility that detects and displays basic hardware information for the machine it runs on, including CPU, RAM, and operating system details.
+A lightweight Python hardware-information tool with a responsive GitHub Pages website. The command-line utility reports basic details about the computer where it runs, including processor, core/thread counts, memory, and operating system.
 
-## Features
+## Live website
 
-- CPU information
-- Physical CPU core and logical thread counts
-- Total installed RAM
-- Operating system and version
+[Open Hardware Heroes 2.0](https://abestech123hardwareheroes2-0.github.io/HardwareHeroes-2.0/)
+
+## What it reports
+
+- Processor name (when available)
+- Physical CPU cores and logical threads
+- Total installed memory
+- Operating system and release
+
+> **Privacy note:** The website cannot inspect a visitor’s hardware. To see hardware details, run the Python script locally on the computer you want to inspect. Running it in GitHub Actions reports information about the hosted runner instead.
 
 ## Requirements
 
 - Python 3.9 or later
-- [psutil](https://pypi.org/project/psutil/)
+- `psutil`
+- A terminal/command prompt
 
-## Run locally
+## Install and run
 
-From the repository directory, install the dependency and run the script:
+Clone the repository and change into its directory:
+
+```bash
+git clone https://github.com/abestech123HardwareHeroes2-0/HardwareHeroes-2.0.git
+cd HardwareHeroes-2.0
+```
+
+Install the dependency and run the script:
 
 ```bash
 python -m pip install psutil
 python detect-hardware.py
 ```
 
-The results will be printed in your terminal.
+On Windows, if `python` is not recognized, use the Python launcher:
 
-## GitHub Actions
+```powershell
+py -m pip install psutil
+py detect-hardware.py
+```
 
-The workflow runs the hardware detection script when changes are pushed to the `main` branch. You can also start it manually from the repository’s **Actions** tab.
+The report is printed in your terminal. If the script says `psutil` is missing, install it with the command above using the same Python interpreter you use to run the script.
 
-> **Note:** In GitHub Actions, the script reports the GitHub-hosted runner’s hardware—not your personal computer’s hardware.
+## Website deployment
+
+The website files are in the [`site/`](site/) directory. GitHub Actions deploys that directory to GitHub Pages when changes are pushed to the `main` branch; deployment can also be started manually from the repository’s **Actions** tab. See [the deployment workflow](.github/workflows/deploy.yml).
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full terms. The software is provided without warranty, as described in the license.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full terms.
