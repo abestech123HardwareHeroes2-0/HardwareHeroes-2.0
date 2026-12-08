@@ -67,6 +67,8 @@
 
 .topic-card {
   position: relative;
+  color: inherit;
+  text-decoration: none;
   min-height: 270px;
   overflow: hidden;
   padding: 22px;
