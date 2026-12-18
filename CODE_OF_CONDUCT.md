@@ -83,15 +83,17 @@ It also applies to public spaces when an individual is officially representing t
 
  Reporting and Enforcement
 
-If you experience or witness behavior that violates this Code of Conduct, please report it to the project maintainers.
+If you experience or witness behavior that violates this Code of Conduct, report it privately to:
 
-Report contact:** [Insert your official project contact email or GitHub contact method]
+  Report contact: abegundesho@gmail.com
 
-Please include relevant details, such as the location of the incident, what happened, and any supporting information you feel comfortable sharing.
+Please include the location of the incident, a description of what happened, and any relevant evidence you are comfortable sharing.
 
-Reports will be reviewed carefully and handled as confidentially as reasonably possible.
+Reports will be reviewed carefully and handled confidentially as reasonably possible.
 
-Depending on the circumstances, maintainers may take one or more of the following actions:
+Depending on the circumstances, maintainers may issue a warning, remove inappropriate content, restrict participation, or permanently exclude someone from project spaces.
+
+Retaliation against anyone who reports a concern in good faith is not acceptable.
 
 1. A private warning.
 2. A request to stop the unacceptable behavior.
@@ -115,9 +117,6 @@ HardwareHeroes2.0 — Learn. Build. Innovate.
 
 Attribution
 
-This Code of Conduct is inspired by the Contributor Covenant, version 1.4.
-
-Contributor Covenant:
-https://www.contributor-covenant.org/version/1/4/code-of-conduct/
-
-This document has been adapted for the HardwareHeroes2.0 community.
+This Code of Conduct is adapted from the
+[Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)
+and customized for the Hardware Heroes 2.0 community.
