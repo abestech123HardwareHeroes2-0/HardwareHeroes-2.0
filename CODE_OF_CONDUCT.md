@@ -81,17 +81,15 @@ This Code of Conduct applies to all HardwareHeroes2.0 community spaces, includin
 
 It also applies to public spaces when an individual is officially representing the project or its community.
 
- Reporting and Enforcement
+ ## Reporting and Enforcement
 
 If you experience or witness behavior that violates this Code of Conduct, report it privately to:
 
-  Report contact: abegundesho@gmail.com
+**Report contact:** [abegundesho@gmail.com]
 
-Please include the location of the incident, a description of what happened, and any relevant evidence you are comfortable sharing.
+Please include where the incident occurred, what happened, and any relevant information you’re comfortable sharing. Reports will be handled confidentially as reasonably possible.
 
-Reports will be reviewed carefully and handled confidentially as reasonably possible.
-
-Depending on the circumstances, maintainers may issue a warning, remove inappropriate content, restrict participation, or permanently exclude someone from project spaces.
+Depending on the circumstances, maintainers may issue a warning, ask someone to stop the behavior, remove inappropriate content, restrict participation, or exclude someone from project spaces. Responses will be proportionate to the severity and frequency of the behavior.
 
 Retaliation against anyone who reports a concern in good faith is not acceptable.
 
