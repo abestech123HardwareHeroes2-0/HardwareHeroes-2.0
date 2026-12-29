@@ -57,7 +57,7 @@ CPU: Example Processor
 CPU Cores: 8
 CPU Threads: 16
 RAM: 16.00 GB
-Operating System: Example OS 1.0
+Operating System: Windows 11
 ```
 
 ## Website deployment
