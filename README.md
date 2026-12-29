@@ -46,6 +46,20 @@ py detect-hardware.py
 
 The report is printed in your terminal. If the script says `psutil` is missing, install it with the command above using the same Python interpreter you use to run the script.
 
+## Example output
+
+The values below are illustrative; your results will depend on the computer where you run the script.
+
+```text
+Hardware Detection Results:
+---------------------------
+CPU: Example Processor
+CPU Cores: 8
+CPU Threads: 16
+RAM: 16.00 GB
+Operating System: Example OS 1.0
+```
+
 ## Website deployment
 
 The website files are in the [`site/`](site/) directory. GitHub Actions deploys that directory to GitHub Pages when changes are pushed to the `main` branch; deployment can also be started manually from the repository’s **Actions** tab. See [the deployment workflow](.github/workflows/deploy.yml).
